@@ -4,7 +4,7 @@ a board_game_project adatbázis leírása
 
 ## Adatbázis diagrammja
 
-![https://github.com/Abradave/boardGames_backend/blob/main/board_game_project%20database.jpg](Adatmodell)
+![Adatmodell](https://github.com/Abradave/boardGames_backend/blob/main/board_game_project%20database.jpg)
 
 ## Employees
 
