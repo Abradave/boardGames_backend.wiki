@@ -1,5 +1,7 @@
 
-A board_game_project adatbázis leírása.
+- A board_game_project adatbázis leírása.
+
+- Az adatbázis export fájlja: [board_game_project.sql](https://github.com/Abradave/boardGames_backend/blob/main/board_game_project.sql) megtalálható a boardGame_backend repoban.
 
 ## Adatbázis diagram
 
